@@ -1,1 +1,1 @@
-Welcome to the Proyecto-1-BI wiki!
+En esta wiki se pueden encontrar los distintos entregables que hacen parte del proyecto.
