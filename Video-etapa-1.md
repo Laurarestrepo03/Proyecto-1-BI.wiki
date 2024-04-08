@@ -1,1 +1,1 @@
-El video de la estapa 1 puede ser visto en [este enlace](https://youtu.be/Q6bw4kUWiYg)
+El video de la estapa 1 puede ser visto en [este enlace](https://youtu.be/Q6bw4kUWiYg).
