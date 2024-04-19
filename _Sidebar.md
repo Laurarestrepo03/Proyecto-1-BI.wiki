@@ -7,5 +7,5 @@
 -----------
 #### Etapa 2
 * [Documento](https://github.com/Laurarestrepo03/Proyecto-1-BI/wiki/documento-etapa-2)
-* [Aplicación](https://github.com/Laurarestrepo03/Proyecto-1-BI/wiki/aplicacion)
+* [Aplicación](https://github.com/Laurarestrepo03/Proyecto-1-BI/wiki/aplicación)
 * [Video](https://github.com/Laurarestrepo03/Proyecto-1-BI/wiki/video-etapa-2)
