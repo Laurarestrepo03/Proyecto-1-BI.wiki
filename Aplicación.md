@@ -6,5 +6,5 @@ Para ejecutar la aplicación se deben seguir los siguientes pasos:
 4. Iniciar la aplicación: `npm start`
 5. Ingresar a la dirección <http:localhost:3000>
 
-Para ver una demostración de su uso, ir a la página [Video](https://github.com/Laurarestrepo03/Proyecto-1-BI/wiki/video)
+Para ver una demostración de su uso, ir a la página [Video](https://github.com/Laurarestrepo03/Proyecto-1-BI/wiki/video-etapa-2).
 
