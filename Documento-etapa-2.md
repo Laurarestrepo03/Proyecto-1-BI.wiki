@@ -1,0 +1,1 @@
+* [Documento etapa 2](https://docs.google.com/document/d/1PASsOPnNkPwOg63Yc9TwRfRWQSZxsPwUvbdkOOpNtWQ/edit?usp=sharing)
