@@ -4,7 +4,7 @@ Para ejecutar la aplicación se deben seguir los siguientes pasos:
 2. Dirigirse a la ruta del repositorio descargado en una terminal
 3. Instalar las dependencias: `npm install`
 4. Iniciar la aplicación: `npm start`
-5. Ingresar a la dirección <http:localhost:3000>
+5. Ingresar a la dirección <http://localhost:3000>
 
 Para ver una demostración de su uso, ir a la página [Video etapa 2](https://github.com/Laurarestrepo03/Proyecto-1-BI/wiki/video-etapa-2).
 
